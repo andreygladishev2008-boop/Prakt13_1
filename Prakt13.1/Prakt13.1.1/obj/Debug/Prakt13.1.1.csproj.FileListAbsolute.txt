@@ -1,0 +1,7 @@
+C:\ГладышевПР_21\Prakt13.1.1\Prakt13.1.1\bin\Debug\Prakt13.1.1.exe.config
+C:\ГладышевПР_21\Prakt13.1.1\Prakt13.1.1\bin\Debug\Prakt13.1.1.exe
+C:\ГладышевПР_21\Prakt13.1.1\Prakt13.1.1\bin\Debug\Prakt13.1.1.pdb
+C:\ГладышевПР_21\Prakt13.1.1\Prakt13.1.1\obj\Debug\Prakt13.1.1.csproj.AssemblyReference.cache
+C:\ГладышевПР_21\Prakt13.1.1\Prakt13.1.1\obj\Debug\Prakt13.1.1.csproj.CoreCompileInputs.cache
+C:\ГладышевПР_21\Prakt13.1.1\Prakt13.1.1\obj\Debug\Prakt13.1.1.exe
+C:\ГладышевПР_21\Prakt13.1.1\Prakt13.1.1\obj\Debug\Prakt13.1.1.pdb
